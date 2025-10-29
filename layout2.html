@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: brown;
+            overflow: hidden;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #ddd;
+        }
+
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+
+        .main {
+            flex: 3;
+            padding: 20px;
+        }
+
+        .sidebar {
+            flex: 1;
+            padding: 20px;
+            background: #66810f;
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #3626b3;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Judul Website</h1>
+        <h2>Deskripsi singkat website</h2>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Tentang</a>
+        <a href="#">Kontak</a>
+        <a href="#">Lainnya</a>
+    </nav>
+
+    <div class="container">
+        <div class="main">
+            <h2>Konten Utama</h2>
+            <p>Ini adalah area konten utama. Tulis artikel atau informasi di sini.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat quam ut quam suscipit varius.</p>
+        </div>
+
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Menu Samping 1</li>
+                <li>Menu Samping 2</li>
+                <li>Menu Samping 3</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Nama Anda. All rights reserved.</p>
+    </footer>
+</body>
+</html>

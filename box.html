@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+            .box2 {
+                width: 100px;
+                height: 100px;
+                background-color: lightblue;
+                margin: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: transform 0,5s ease;
+                animation: putar 4s linear infinite;
+            }
+            @keyframes putar {
+                from{
+                    transform: rotate(0deg);
+                }
+                to{
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+    </head>

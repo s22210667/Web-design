@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Workshop HTML(UJIAN PRAKTER WEB DESIGN)</title>
+</head>
+<body>
+    <h1>Formulir Pendaftaran Workshop HTML(UJIAN PRAKTER WEB DESIGN)</h1>
+    <h5>Workshop ini di ciptakan untuk memperkuat dasar HTML hingga pembuatan form silakan isi formulir di bawah ini untuk mendaftar sebagai peserta</h5>
+
+    <img src="image/selamat.png" width="700" height="250"> 
+
+    <p>
+    <a href="index.html">Tentang|Kontak</a>
+    </p>
+    <h2>Jadwal Workshop</h2>
+    
+<table border="1" cellpadding="5" cellspacing="0">
+    <tr>
+        <th>Tanggal</th>
+        <th>Waktu</th>
+        <th>Materi</th>
+    </tr>
+    <tr>
+        <td>1 september 2025</td>
+        <td>09:00–11:00</td>
+        <td>Permulaan HTML</td>
+    </tr>
+    <tr>
+        <td>2 september 2025</td>
+        <td>09:00–11:00</td>
+        <td>HTML Lanjutan</td>
+    </tr>
+    <tr>
+        <td>3 september 2025</td>
+        <td>09:00–11:00</td>
+        <td>Praktik Form</td>
+    </tr>
+</table>
+
+<br>
+
+<h3>Data Peserta</h3>
+
+<br action="" method="post">
+    Nama Lengkap: <input type="text" name="nama"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Password: <input type="password" name="password"><br><br>
+
+    Jenis Kelamin: 
+    <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+    <input type="radio" name="gender" value="Perempuan"> Perempuan
+    <br><br>
+
+    Pilih Materi Tambahan:<br>
+    <input type="checkbox" name="materi" value="Lanjutan"> Materi Lanjutan<br>
+    <input type="checkbox" name="sertifikat" value="Ya"> Sertifikat<br><br>
+
+    Pilih Kota: 
+    <select name="kota">
+        <option value="">Pilih Kota</option>
+        <option value="Manado">Jakarta</option>
+        <option value="Bandung">Bandung</option>
+        <option value="Surabaya">Surabaya</option>
+        <option value="Yogyakarta">Yogyakarta</option>
+        <option value="Jakarta">Medan</option>
+    </select><br></br>
+
+    Pilih Mentor: 
+    <input type="text" name="mentor"><br><br>
+
+    Catatan Tambahan:<br>
+    <textarea name="catatan" rows="6" cols="40"></textarea><br><br>
+
+    Kuota Terisi
+    <label for="kuota"></label><br>
+    <progress id="kuota" value="30" max="100"></progress><br><br>
+
+    Tingkat Penguasaan Peserta:
+    <label for="tingkat"></label><br>
+    <progress id="tingkat" value="20" max="100"></progress> 
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+</body>
+</html>
